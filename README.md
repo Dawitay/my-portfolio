@@ -15,6 +15,6 @@ npm run dev
 npm run build
 ```
 
-## Deploy
+## Deployed on
 
-See the setup steps provided in chat for VS Code + Vercel deployment.
+https://my-portfolio-eight-cyan-32.vercel.app/
